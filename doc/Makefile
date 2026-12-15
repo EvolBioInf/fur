@@ -15,8 +15,8 @@ furDoc.pdf: furDoc.tex $(SRC1) $(SRC2) ../stream/time_*.ps ../stream/memory.ps .
 	dvips furDoc -o -q
 	ps2pdf -dALLOWPSTRANSPARENCY furDoc.ps
 publish: furDoc.pdf
-	if [ -d ~/WinHome/nextCloud ]; then \
-		cp furDoc.pdf ~/WinHome/nextCloud/docs; \
+	if [ -d ~/WinHome/Nextcloud ]; then \
+		cp furDoc.pdf ~/WinHome/Nextcloud/docs; \
 	fi
 %.tex: ../*/%.org furDoc.tex
 	bash ../scripts/org2nw $< | awk -f ../scripts/preWeave.awk | noweave -n -x | sed 's/_test/\\_test/g' > $@
