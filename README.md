@@ -1,4 +1,4 @@
-# [`fur`](https://owncloud.gwdg.de/index.php/s/6PpPRqNzLpSbtGq): Find Unique Regions
+# [`fur`](https://evolbio.files.academiccloud.de/s/tDTW2y7aJBYWFcP): Find Unique Regions
 ## Description
 The program `fur` takes as input a set of target genome sequences and
 a set of related genome sequences, the neighbors. It returns the
