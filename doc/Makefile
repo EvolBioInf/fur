@@ -15,8 +15,8 @@ furDoc.pdf: furDoc.tex $(SRC1) $(SRC2) ../stream/time_*.ps ../stream/memory.ps .
 	dvips furDoc -o -q
 	ps2pdf -dALLOWPSTRANSPARENCY furDoc.ps
 publish: furDoc.pdf
-	if [ -d /mnt/c/Users/haubold/ownCloud\ -\ haubold@evolbio.mpg.de@owncloud.gwdg.de/docs/ ]; then \
-		cp furDoc.pdf /mnt/c/Users/haubold/ownCloud\ -\ haubold@evolbio.mpg.de@owncloud.gwdg.de/docs/; \
+	if [ -d ~/nextCloud ]; then \
+		cp furDoc.pdf ~/nextCloud/docs; \
 	fi
 %.tex: ../*/%.org furDoc.tex
 	bash ../scripts/org2nw $< | awk -f ../scripts/preWeave.awk | noweave -n -x | sed 's/_test/\\_test/g' > $@
